@@ -29,55 +29,55 @@ function toggleDarkMode() {
     }
 }
 
+// Paint one desktop Time Travel toggle from the current date / enabled / missing state
+function applyTimeTravelToggleButton(timeTravelButton) {
+    if (!timeTravelButton) return;
+    if (window.timeTravelDataMissing && selectedTimeTravelDate) {
+        timeTravelButton.innerHTML = '⏰ No Data';
+        timeTravelButton.classList.add('active', 'missing-data');
+        timeTravelButton.setAttribute('title', `No data available for ${selectedTimeTravelDate}. Click to disable time travel.`);
+        return;
+    }
+    timeTravelButton.classList.remove('missing-data');
+    if (isTimeTravelEnabled && selectedTimeTravelDate) {
+        timeTravelButton.innerHTML = `⏰ ${selectedTimeTravelDate}`;
+        timeTravelButton.classList.add('active');
+        timeTravelButton.setAttribute('title', `Time travel mode enabled for ${selectedTimeTravelDate}. Click to disable.`);
+    } else if (selectedTimeTravelDate) {
+        timeTravelButton.innerHTML = '⏰ Time Travel';
+        timeTravelButton.classList.remove('active');
+        timeTravelButton.setAttribute('title', `Data available for ${selectedTimeTravelDate}. Click to enable time travel.`);
+    } else {
+        timeTravelButton.innerHTML = '⏰ Time Travel';
+        timeTravelButton.classList.remove('active');
+        timeTravelButton.setAttribute('title', 'Time travel mode disabled. Click to enable.');
+    }
+}
+
 // Update time travel button status (available, missing, disabled)
 function updateTimeTravelButtonStatus(status) {
-    //console.log('updateTimeTravelButtonStatus called with status:', status);
-    // Set global variable for missing data state
     window.timeTravelDataMissing = (status === 'missing');
-    // Update desktop toggle button
-    const timeTravelBtn = document.querySelector('.time-travel-btn');
-    //console.log('updateTimeTravelButtonStatus: Found desktop button:', !!timeTravelBtn);
-    if(timeTravelBtn) {
-        if(status === 'missing') {
-            //console.log('updateTimeTravelButtonStatus: Setting desktop button to missing');
-            timeTravelBtn.innerHTML = '⏰ No Data';
-            timeTravelBtn.classList.add('active', 'missing-data');
-            timeTravelBtn.setAttribute('title', `No data available for ${selectedTimeTravelDate}. Click to enable time travel.`);
-            //console.log('updateTimeTravelButtonStatus: Desktop button text after update:', timeTravelBtn.innerHTML);
-        } else if(status === 'available') {
-            if (isTimeTravelEnabled) {
-                timeTravelBtn.innerHTML = '⏰ Time Travel';
-                timeTravelBtn.classList.add('active');
-                timeTravelBtn.classList.remove('missing-data');
-                timeTravelBtn.setAttribute('title', `Time travel mode enabled for ${selectedTimeTravelDate}. Click to disable.`);
-            } else {
-                timeTravelBtn.innerHTML = '⏰ Time Travel';
-                timeTravelBtn.classList.remove('active', 'missing-data');
-                timeTravelBtn.setAttribute('title', `Data available for ${selectedTimeTravelDate}. Click to enable time travel.`);
-            }
-        } else {
-            timeTravelBtn.innerHTML = '⏰ Time Travel';
-            timeTravelBtn.classList.remove('active', 'missing-data');
-            timeTravelBtn.setAttribute('title', 'Time travel mode disabled. Click to enable.');
-        }
-    }
-    
-    // Update mobile toggle button
+    document.querySelectorAll('.time-travel-btn').forEach(applyTimeTravelToggleButton);
+
     const mobileTimeTravelBtn = document.getElementById('mobileTimeTravelBtn');
     if(mobileTimeTravelBtn) {
         if(status === 'missing') {
+            mobileTimeTravelBtn.textContent = '⏰ No Data';
             mobileTimeTravelBtn.classList.add('active', 'missing-data');
-            mobileTimeTravelBtn.setAttribute('title', `No data available for ${selectedTimeTravelDate}. Click to enable time travel.`);
+            mobileTimeTravelBtn.setAttribute('title', `No data available for ${selectedTimeTravelDate}. Click to disable time travel.`);
         } else if(status === 'available') {
             if (isTimeTravelEnabled) {
+                mobileTimeTravelBtn.textContent = `⏰ ${selectedTimeTravelDate}`;
                 mobileTimeTravelBtn.classList.add('active');
                 mobileTimeTravelBtn.classList.remove('missing-data');
                 mobileTimeTravelBtn.setAttribute('title', `Time travel mode enabled for ${selectedTimeTravelDate}. Click to disable.`);
             } else {
+                mobileTimeTravelBtn.textContent = '⏰ Time Travel';
                 mobileTimeTravelBtn.classList.remove('active', 'missing-data');
                 mobileTimeTravelBtn.setAttribute('title', `Data available for ${selectedTimeTravelDate}. Click to enable time travel.`);
             }
         } else {
+            mobileTimeTravelBtn.textContent = '⏰ Time Travel';
             mobileTimeTravelBtn.classList.remove('active', 'missing-data');
             mobileTimeTravelBtn.setAttribute('title', 'Time travel mode disabled. Click to enable.');
         }
@@ -761,63 +761,29 @@ function initializeUI() {
         }
         
         datepicker.onchange = async function(){
-            console.log('datepicker.onchange triggered');
-            console.log('isLoading:', isLoading);
-            if (isLoading) {
-                console.log('Loading state active, returning early');
-                return; // Prevent multiple simultaneous requests
-            }
-            
             const selectedDate = datepicker.value;
-            console.log('Selected date:', selectedDate);
-            selectedTimeTravelDate = selectedDate; // Save the selected date
-            saveSettings();
-            
-            // Update time travel message
-            updateTimeTravelMessage();
-            
+            selectedTimeTravelDate = selectedDate || '';
+
+            // A chosen date is the time-travel control. Clearing it returns to today.
             if (!selectedDate) {
-                selectedTimeTravelDate = "";
-                saveSettings();
-                updateTimeTravelButtonStatus('disabled');
-                updateTimeTravelMessage();
-                return;
+                isTimeTravelEnabled = false;
+                window.timeTravelDataMissing = false;
+            } else if (!isTimeTravelEnabled) {
+                isTimeTravelEnabled = true;
             }
-            
-            // Only fetch data if time travel is enabled
-            if (isTimeTravelEnabled) {
-                console.log('Time travel is enabled, fetching data');
-                // Set loading state
-                setLoadingState(true);
-                
-                try {
-                    // Check data availability first
-                    const cacheData = await window.githubCacheFetcher.fetchWorldRecordsForDate(selectedDate);
-                    if (!cacheData || Object.keys(cacheData).length === 0) {
-                        updateTimeTravelButtonStatus('missing');
-                    } else {
-                        updateTimeTravelButtonStatus('available');
-                    }
-                    
-                    // Use Quick Fetch instead of direct API calls
-                    console.log('Calling quickFetchWorldRecords');
-                    await quickFetchWorldRecords();
-                    
-                } catch (error) {
-                    console.error('Error in date picker change:', error);
-                    updateTimeTravelButtonStatus('missing');
-                } finally {
-                    // Clear loading state
-                    setLoadingState(false);
-                }
-            } else {
-                // Check data availability even if time travel is disabled
-                const cacheData = await window.githubCacheFetcher.fetchWorldRecordsForDate(selectedDate);
-                if (!cacheData || Object.keys(cacheData).length === 0) {
-                    updateTimeTravelButtonStatus('missing');
-                } else {
-                    updateTimeTravelButtonStatus('available');
-                }
+
+            saveSettings();
+            updateTimeTravelMessage();
+            updateTimeTravelButtonStatus(selectedDate ? 'available' : 'disabled');
+
+            // quickFetchWorldRecords owns the loading flag and ignores calls made while it is set.
+            if (isLoading) return;
+
+            try {
+                await quickFetchWorldRecords();
+            } catch (error) {
+                console.error('Error in date picker change:', error);
+                updateTimeTravelButtonStatus('missing');
             }
         }
     }

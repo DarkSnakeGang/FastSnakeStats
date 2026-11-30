@@ -916,39 +916,38 @@ function setupMobileSettingsEventListeners() {
         datePicker.value = selectedTimeTravelDate || '';
         
         datePicker.addEventListener('change', async function() {
-            selectedTimeTravelDate = this.value;
-            
-            // If a date is selected, enable time travel mode
-            if (this.value && !isTimeTravelEnabled) {
+            selectedTimeTravelDate = this.value || '';
+
+            // A chosen date turns time travel on. Clearing the date returns to today.
+            if (!this.value) {
+                isTimeTravelEnabled = false;
+            } else if (!isTimeTravelEnabled) {
                 isTimeTravelEnabled = true;
-                updateMobileTimeTravelButtonState();
             }
-            
+            updateMobileTimeTravelButtonState();
             saveSettings();
-            
-            // Update time travel message
+
             if (typeof updateTimeTravelMessage === 'function') {
                 updateTimeTravelMessage();
             }
-            
-            // Check data availability for the selected date
-            if (this.value) {
-                const cacheData = await window.githubCacheFetcher.fetchWorldRecordsForDate(this.value);
-                if (!cacheData || Object.keys(cacheData).length === 0) {
-                    updateTimeTravelButtonStatus('missing');
-                } else {
-                    updateTimeTravelButtonStatus('available');
-                }
-            } else {
+
+            if (!this.value) {
                 updateTimeTravelButtonStatus('disabled');
-            }
-            
-            // Refresh data with the new date if time travel is enabled
-            if (isTimeTravelEnabled && selectedTimeTravelDate) {
-                // Use Quick Fetch instead of direct API calls
-                if (typeof quickFetchWorldRecords === 'function') {
+                if (typeof quickFetchWorldRecords === 'function' && !isLoading) {
                     quickFetchWorldRecords();
                 }
+                return;
+            }
+
+            const cacheData = await window.githubCacheFetcher.fetchWorldRecordsForDate(this.value);
+            if (!cacheData || Object.keys(cacheData).length === 0) {
+                updateTimeTravelButtonStatus('missing');
+            } else {
+                updateTimeTravelButtonStatus('available');
+            }
+
+            if (typeof quickFetchWorldRecords === 'function' && !isLoading) {
+                quickFetchWorldRecords();
             }
         });
     }

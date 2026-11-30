@@ -1137,19 +1137,12 @@ function updateTableSelector(){
         stopResumeButton.style.cursor = 'pointer';
     }
     
-    // Also update the time travel button state
-    var timeTravelButton = document.querySelector('.time-travel-btn');
-    if (timeTravelButton) {
-        if(isTimeTravelEnabled) {
-            timeTravelButton.innerHTML = '⏰ Time Travel';
-            timeTravelButton.classList.add('active');
-            timeTravelButton.setAttribute('title', 'Time travel mode enabled. Click to disable.');
-        } else {
-            timeTravelButton.innerHTML = '⏰ Time Travel';
-            timeTravelButton.classList.remove('active');
-            timeTravelButton.setAttribute('title', 'Time travel mode disabled. Click to enable.');
+    // Also update the time travel button state (Board options and the Time Travel screen)
+    document.querySelectorAll('.time-travel-btn').forEach(function (timeTravelButton) {
+        if (typeof applyTimeTravelToggleButton === 'function') {
+            applyTimeTravelToggleButton(timeTravelButton);
         }
-    }
+    });
     
     // Also update the multiple tables button state
     var multipleTablesButton = document.querySelector('.multiple-tables-btn');
@@ -1624,28 +1617,7 @@ function generateTableSelector(){
     multipleTablesButton.onclick = toggleMultipleTables;
     optionsButtonGroup.appendChild(multipleTablesButton);
     
-    var timeTravelButton = document.createElement('button');
-    timeTravelButton.setAttribute('class', 'table-option-btn time-travel-btn');
-    if(isTimeTravelEnabled) {
-        // Check if the existing button has missing-data class
-        const existingButton = document.querySelector('.time-travel-btn');
-        const hasMissingData = existingButton && existingButton.classList.contains('missing-data');
-        
-        if (hasMissingData) {
-            timeTravelButton.innerHTML = '⏰ No Data';
-            timeTravelButton.classList.add('active', 'missing-data');
-            timeTravelButton.setAttribute('title', `No data available for ${window.selectedTimeTravelDate}. Click to disable time travel.`);
-        } else {
-            timeTravelButton.innerHTML = '⏰ Time Travel';
-            timeTravelButton.classList.add('active');
-            timeTravelButton.setAttribute('title', `Time travel mode enabled for ${window.selectedTimeTravelDate}. Click to disable.`);
-        }
-    } else {
-        timeTravelButton.innerHTML = '⏰ Time Travel';
-        timeTravelButton.setAttribute('title', 'Time travel mode disabled. Click to enable.');
-    }
-    timeTravelButton.onclick = toggleTimeTravel;
-    optionsButtonGroup.appendChild(timeTravelButton);
+    optionsButtonGroup.appendChild(createTimeTravelToggleButton());
 
     var categoryIconsToggle = document.createElement('button');
     categoryIconsToggle.setAttribute('class', 'table-option-btn category-icons-toggle');
@@ -1702,6 +1674,20 @@ function parkSettingsTools() {
     host.appendChild(tools);
 }
 
+function createTimeTravelToggleButton() {
+    var timeTravelButton = document.createElement('button');
+    timeTravelButton.type = 'button';
+    timeTravelButton.setAttribute('class', 'table-option-btn time-travel-btn');
+    timeTravelButton.onclick = toggleTimeTravel;
+    if (typeof applyTimeTravelToggleButton === 'function') {
+        applyTimeTravelToggleButton(timeTravelButton);
+    } else {
+        timeTravelButton.innerHTML = '⏰ Time Travel';
+        timeTravelButton.setAttribute('title', 'Time travel mode disabled. Click to enable.');
+    }
+    return timeTravelButton;
+}
+
 function mountSettingsTools(rightCol) {
     var tools = document.getElementById('settingsTools');
     if (!tools || !rightCol) return;
@@ -1710,6 +1696,10 @@ function mountSettingsTools(rightCol) {
     var toolsLabel = document.createElement('label');
     toolsLabel.textContent = 'Time Travel';
     toolsWrap.appendChild(toolsLabel);
+    var toggleRow = document.createElement('div');
+    toggleRow.setAttribute('class', 'time-travel-toggle-row');
+    toggleRow.appendChild(createTimeTravelToggleButton());
+    toolsWrap.appendChild(toggleRow);
     toolsWrap.appendChild(tools);
     rightCol.appendChild(toolsWrap);
 }
