@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-04T11:43:26.899Z",
+  "lastUpdated": "2026-12-05T04:48:01.576Z",
   "version": 1,
   "backfillComplete": true,
   "otherBackfillComplete": true,
-  "lastVerifyDate": "2026-12-02T17:00:17Z",
-  "seenRuns": 49719,
-  "totalRuns": 49719,
+  "lastVerifyDate": "2026-12-05T01:23:09Z",
+  "seenRuns": 49733,
+  "totalRuns": 49733,
   "totalsByGame": {
-    "o1y9pyk6": 48579,
+    "o1y9pyk6": 48593,
     "9dow0go1": 1140
   },
   "officialTotalsByGame": {
@@ -197,8 +197,8 @@
       "category": "25 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Bridge/25_Apples.json",
-      "count": 141,
-      "sha": "b60dd967f856ebb833d40cf00425c89177e7c8af"
+      "count": 142,
+      "sha": "5308f46bc1a38a49fda62bf0ceb63451e5a2f7a4"
     },
     {
       "mode": "Bridge",
@@ -221,8 +221,8 @@
       "category": "High Score",
       "board": true,
       "path": "time-travel-cache/runs/Bridge/High_Score.json",
-      "count": 86,
-      "sha": "f0c553726e7d437cfe2faec2beff64f3d75bbf9f"
+      "count": 87,
+      "sha": "4f15f1679ddeb0337e23e7bc170472f90927fb52"
     },
     {
       "mode": "Burger",
@@ -781,40 +781,40 @@
       "category": "25 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Minesweeper/25_Apples.json",
-      "count": 501,
-      "sha": "4442bcc8da80d5e142a278eb72e0150bfb4366a2"
+      "count": 502,
+      "sha": "c04e1a05dbd5a1c0e2f92a9cad2f0398630ad45e"
     },
     {
       "mode": "Minesweeper",
       "category": "50 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Minesweeper/50_Apples.json",
-      "count": 274,
-      "sha": "d54713784e22287ed67ef6c207b9eb9476ee909b"
+      "count": 275,
+      "sha": "959abbf480ffaf96896b63ac1cb8687e20b4fc9b"
     },
     {
       "mode": "Minesweeper",
       "category": "All Apples",
       "board": true,
       "path": "time-travel-cache/runs/Minesweeper/All_Apples.json",
-      "count": 89,
-      "sha": "f169ef0ad723ae4f11e79017cccc0951c07e9cf9"
+      "count": 90,
+      "sha": "0ac07a94fb5db70b44aa0eac7c45095fcc39adee"
     },
     {
       "mode": "Minesweeper",
       "category": "High Score",
       "board": true,
       "path": "time-travel-cache/runs/Minesweeper/High_Score.json",
-      "count": 416,
-      "sha": "6cecc14268037b15342c273dbdd912ef7690f19f"
+      "count": 417,
+      "sha": "4f400369a90790d124a3cad84807910f5bba35c4"
     },
     {
       "mode": "Peaceful",
       "category": "100 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Peaceful/100_Apples.json",
-      "count": 675,
-      "sha": "560ca031bab3fd6b0116ae8357ea496fe5926137"
+      "count": 677,
+      "sha": "534ace17e21af7b0587c3c0cdb2a9d7433c528e0"
     },
     {
       "mode": "Peaceful",
@@ -829,16 +829,16 @@
       "category": "50 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Peaceful/50_Apples.json",
-      "count": 1150,
-      "sha": "fe008075c75b083437973711edd0559368c150c9"
+      "count": 1153,
+      "sha": "b7e14893420687c1479ec6d2687b311adc5ed0e6"
     },
     {
       "mode": "Peaceful",
       "category": "All Apples",
       "board": true,
       "path": "time-travel-cache/runs/Peaceful/All_Apples.json",
-      "count": 1267,
-      "sha": "5fd24d84b73616b511557fe7ce0a57c2c1710738"
+      "count": 1270,
+      "sha": "5e3dcd64e84d9c1b8d969510944308db1c419461"
     },
     {
       "mode": "Poison",
