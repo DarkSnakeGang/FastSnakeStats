@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-06T04:22:20.837Z",
+  "lastUpdated": "2026-12-07T04:44:25.707Z",
   "version": 1,
   "backfillComplete": true,
   "otherBackfillComplete": true,
-  "lastVerifyDate": "2026-12-05T20:54:49Z",
-  "seenRuns": 49748,
-  "totalRuns": 49748,
+  "lastVerifyDate": "2026-12-06T21:03:10Z",
+  "seenRuns": 49749,
+  "totalRuns": 49749,
   "totalsByGame": {
     "o1y9pyk6": 48608,
-    "9dow0go1": 1140
+    "9dow0go1": 1141
   },
   "officialTotalsByGame": {
     "checkedAt": "2026-10-10T01:54:41.729Z",
@@ -1381,8 +1381,8 @@
       "level": null,
       "board": false,
       "path": "time-travel-cache/runs-other/snake_game_ce/Combined.json",
-      "count": 12,
-      "sha": "c1914477c8e16a37bdd40b5c8941c677ae8cfc2f"
+      "count": 13,
+      "sha": "27913762d28894e02904e8707321dea3d56b4bd2"
     },
     {
       "game": "9dow0go1",
