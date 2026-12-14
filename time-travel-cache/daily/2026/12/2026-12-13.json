@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "timestamp": "2026-12-14T11:06:14.885Z",
+  "timestamp": "2026-12-14T15:49:48.634Z",
   "source": "runs-derived",
   "records": {
     "5 Apples|Normal|Standard|Arrow|100 Apples": {
@@ -219516,27 +219516,31 @@
       ],
       "runs": [
         {
-          "id": "mrpd617z",
+          "id": "mr543xgy",
           "date": "2026-12-13",
-          "weblink": "https://www.speedrun.com/snake_game/runs/mrpd617z",
+          "weblink": "https://www.speedrun.com/snake_game/runs/mr543xgy",
           "times": {
-            "primary": "PT0.130S",
-            "primary_t": 0.13
+            "primary": "PT6.615S",
+            "primary_t": 6.615
           },
           "players": {
             "data": [
               {
                 "rel": "user",
-                "id": "8vrreznx",
+                "id": "j5w7zlqj",
                 "names": {
-                  "international": "RiceVersion"
+                  "international": "SpaceDoge"
                 },
-                "weblink": "https://www.speedrun.com/user/RiceVersion",
+                "weblink": "https://www.speedrun.com/user/SpaceDoge",
                 "name-style": {
-                  "style": "solid",
-                  "color": {
-                    "light": "#EE2222",
-                    "dark": "#EE4444"
+                  "style": "gradient",
+                  "color-from": {
+                    "light": "#4646CE",
+                    "dark": "#6666EE"
+                  },
+                  "color-to": {
+                    "light": "#4646CE",
+                    "dark": "#6666EE"
                   }
                 }
               }

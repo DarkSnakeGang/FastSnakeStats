@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-14T11:06:45.099Z",
+  "lastUpdated": "2026-12-14T15:49:29.650Z",
   "source": "runs-derived",
-  "totalPlayers": 958,
+  "totalPlayers": 957,
   "players": [
     {
       "id": "8greko7x",
@@ -56,8 +56,8 @@
       },
       "latest": {
         "date": "2026-12-14",
-        "count": 300,
-        "percentage": 5.34
+        "count": 301,
+        "percentage": 5.36
       }
     },
     {
@@ -18102,25 +18102,6 @@
       },
       "peakPercentage": {
         "date": "2026-10-01",
-        "percentage": 0.02
-      },
-      "latest": {
-        "date": "2026-12-14",
-        "count": 1,
-        "percentage": 0.02
-      }
-    },
-    {
-      "id": "8vrreznx",
-      "name": "RiceVersion",
-      "totalRecords": 1,
-      "totalDates": 70,
-      "peakRecords": {
-        "date": "2026-12-14",
-        "count": 1
-      },
-      "peakPercentage": {
-        "date": "2026-10-06",
         "percentage": 0.02
       },
       "latest": {
