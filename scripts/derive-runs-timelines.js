@@ -6,7 +6,9 @@
  *   time-travel-cache/metadata/available-dates-runs.json
  *
  * WR-as-of day D = best verified run with play date <= D (High Score: higher
- * primary_t wins; timed: lower primary_t wins). Ties keep all equal bests.
+ * primary_t wins; timed: lower primary_t wins). Ties keep all equal bests from
+ * different players. "Fake dupes" (the same player matching their own WR time
+ * again on a later run) are ignored: only that player's earliest run counts.
  *
  * Usage:
  *   node scripts/derive-runs-timelines.js
@@ -35,6 +37,21 @@ function betterThan(a, b, highScore) {
 function equalTime(a, b) {
     if (a.timeT == null || b.timeT == null) return a.time === b.time;
     return a.timeT === b.timeT;
+}
+
+/** Stable identity for "same player": SRC user id, else guest name (case-insensitive). */
+function playerKey(run) {
+    const id = run.p != null ? run.p : run.playerId;
+    const name = run.n != null ? run.n : run.playerName;
+    const guest = run.g != null ? run.g : run.guest;
+    if (id && !guest && !String(id).startsWith('guest:')) return 'u:' + id;
+    if (name) return 'g:' + String(name).toLowerCase();
+    return id ? 'u:' + id : null;
+}
+
+function samePlayer(a, b) {
+    const ka = playerKey(a);
+    return ka != null && ka === playerKey(b);
 }
 
 function loadAllRuns() {
@@ -71,6 +88,7 @@ function buildTimelineForBoard(runs) {
 
     // Simulate chronological WR changes
     let current = []; // tied WR holders
+    const submittedById = new Map(runs.map((r) => [r.id, String(r.submitted || r.verifyDate || '')]));
     const events = []; // { d, runs: [{id,t,pt,p,n,w,g}] }
 
     for (const run of sorted) {
@@ -99,8 +117,22 @@ function buildTimelineForBoard(runs) {
             current = [slim];
             events.push({ d: run.date, runs: current.slice() });
         } else if (equalTime(cand, bestCmp)) {
-            // Tie — add if new run id
-            if (!current.some((r) => r.id === slim.id)) {
+            // Tie — add if new run id, unless that player already holds this
+            // exact time (fake dupe: only their earliest run is the record)
+            const dupeIdx = current.findIndex((r) => r.id !== slim.id && samePlayer(r, slim));
+            if (dupeIdx >= 0) {
+                // Same play date: keep whichever copy was submitted first
+                const held = current[dupeIdx];
+                const last = events[events.length - 1];
+                const heldSub = submittedById.get(held.id) || '';
+                const candSub = submittedById.get(slim.id) || '';
+                if (last && last.d === run.date && candSub && heldSub && candSub < heldSub &&
+                    runs.some((r) => r.id === held.id && r.date === run.date)) {
+                    current = current.slice();
+                    current[dupeIdx] = slim;
+                    last.runs = current.slice();
+                }
+            } else if (!current.some((r) => r.id === slim.id)) {
                 current = current.concat([slim]);
                 events.push({ d: run.date, runs: current.slice() });
             }
@@ -285,6 +317,7 @@ module.exports = {
     buildDaySnapshot,
     toDailyRecordShape,
     isHighScoreCategory,
+    samePlayer,
     TIMELINES_FILE,
     AVAILABLE_DATES_FILE,
     OUT_DIR
