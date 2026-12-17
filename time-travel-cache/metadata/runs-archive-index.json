@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-16T10:21:27.355Z",
+  "lastUpdated": "2026-12-17T03:35:58.606Z",
   "version": 1,
   "backfillComplete": true,
   "otherBackfillComplete": true,
-  "lastVerifyDate": "2026-12-15T00:49:05Z",
-  "seenRuns": 49832,
-  "totalRuns": 49824,
+  "lastVerifyDate": "2026-12-16T23:23:44Z",
+  "seenRuns": 49842,
+  "totalRuns": 49834,
   "totalsByGame": {
-    "o1y9pyk6": 48683,
+    "o1y9pyk6": 48693,
     "9dow0go1": 1141
   },
   "officialTotalsByGame": {
@@ -173,8 +173,8 @@
       "category": "All Apples",
       "board": true,
       "path": "time-travel-cache/runs/Borderless/All_Apples.json",
-      "count": 309,
-      "sha": "df8efbe7cd3875734cf857f04d6e964be9a7b482"
+      "count": 310,
+      "sha": "64edfa32be57cf227d0654716b7eb7b935361891"
     },
     {
       "mode": "Borderless",
@@ -725,8 +725,8 @@
       "category": "All Apples",
       "board": true,
       "path": "time-travel-cache/runs/Magnet/All_Apples.json",
-      "count": 417,
-      "sha": "cd01db58010fa8c25d0fa03aa8a6fbffeef66040"
+      "count": 424,
+      "sha": "d45ba0a6eacb0e1f6836d6d110fa7f7c4a60f66a"
     },
     {
       "mode": "Magnet",
@@ -949,8 +949,8 @@
       "category": "All Apples",
       "board": true,
       "path": "time-travel-cache/runs/Shield/All_Apples.json",
-      "count": 96,
-      "sha": "757d7932f1cafa60fddd38e0e3996a763d8be6e1"
+      "count": 97,
+      "sha": "35d09f537ec7d436b687ad3df5850f6cc0cf93d3"
     },
     {
       "mode": "Shield",
@@ -1029,8 +1029,8 @@
       "category": "All Apples",
       "board": true,
       "path": "time-travel-cache/runs/Statue/All_Apples.json",
-      "count": 272,
-      "sha": "7d917a970d8b229bf297245199408cc00902c803"
+      "count": 273,
+      "sha": "7ec3a7af0acdb8bbd76487d89a519718ab324d47"
     },
     {
       "mode": "Statue",
