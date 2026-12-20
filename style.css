@@ -3771,6 +3771,8 @@ body.dark-mode .quick-fetch-btn:disabled {
 		font-size: 12px !important;
 	}
 
+	.ranglist-scroll .ranglist-rank-header,
+	.ranglist-scroll .ranglist-rank-cell,
 	.ranglist-scroll .ranglist-count-header,
 	.ranglist-scroll .ranglist-count-cell,
 	.ranglist-scroll .ranglist-percentage-header,
@@ -3803,6 +3805,17 @@ body.dark-mode .quick-fetch-btn:disabled {
 	.ranglist-scroll .ranglist-count-cell,
 	.ranglist-scroll .ranglist-percentage-cell {
 		font-size: 12px !important;
+	}
+
+	/* Compact # placement column to the left of Player */
+	.ranglist-wrapper .ranglist-rank-header,
+	.ranglist-wrapper .ranglist-rank-cell {
+		width: 1%;
+		padding-left: 6px;
+		padding-right: 6px;
+		text-align: center;
+		white-space: nowrap;
+		font-variant-numeric: tabular-nums;
 	}
 
 	.ranglist-panel-title {

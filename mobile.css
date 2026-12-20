@@ -948,6 +948,7 @@ body.dark-mode .mobile-main .mobile-individual-refresh-btn:hover {
 
 	body.dark-mode .mobile-table-wrapper .result,
 	body.dark-mode .mobile-multiple-tables-container .result,
+	body.dark-mode .mobile-summary-wrapper .ranglist-rank-cell,
 	body.dark-mode .mobile-summary-wrapper .ranglist-count-cell,
 	body.dark-mode .mobile-summary-wrapper .ranglist-percentage-cell,
 	body.dark-mode .mobile-summary-wrapper .ranglist-overall-cell {
@@ -1125,22 +1126,30 @@ body.dark-mode .mobile-main .mobile-individual-refresh-btn:hover {
 		background: rgba(255, 255, 255, 0.02);
 	}
 
-	/* Keep Player/Count/Overall%/Relative% readable on narrow screens */
+	/* Keep #/Player/Count/Overall%/Relative% readable on narrow screens */
+	.mobile-summary-wrapper .ranglist-rank-header,
+	.mobile-summary-wrapper .ranglist-rank-cell {
+		width: 8%;
+		padding-left: 1px;
+		padding-right: 1px;
+		white-space: nowrap;
+	}
+
 	.mobile-summary-wrapper .ranglist-player-header,
 	.mobile-summary-wrapper .ranglist-player-cell {
-		width: 34%;
+		width: 30%;
 	}
 
 	.mobile-summary-wrapper .ranglist-count-header,
 	.mobile-summary-wrapper .ranglist-count-cell {
-		width: 16%;
+		width: 14%;
 	}
 
 	.mobile-summary-wrapper .ranglist-overall-header,
 	.mobile-summary-wrapper .ranglist-overall-cell,
 	.mobile-summary-wrapper .ranglist-relative-header,
 	.mobile-summary-wrapper .ranglist-relative-cell {
-		width: 25%;
+		width: 24%;
 	}
 
 	.mobile-summary-wrapper tr:hover td {
@@ -1158,6 +1167,7 @@ body.dark-mode .mobile-main .mobile-individual-refresh-btn:hover {
 		background-color: #4C792D !important;
 	}
 
+	.mobile-summary-wrapper .ranglist-rank-cell,
 	.mobile-summary-wrapper .ranglist-count-cell {
 		font-weight: 700;
 		color: #ffffff !important;

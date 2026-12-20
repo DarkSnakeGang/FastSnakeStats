@@ -1795,6 +1795,12 @@ function generateRanglist(){
     // Create a single header row with proper column structure
     var row = document.createElement('tr');
     
+    // # placement column header
+    var rankHeader = document.createElement('th');
+    rankHeader.textContent = '#';
+    rankHeader.setAttribute('class', 'ranglist-rank-header');
+    row.appendChild(rankHeader);
+
     // Player column header
     var nameHeader = document.createElement('th');
     nameHeader.textContent = 'Player';
@@ -1835,13 +1841,29 @@ function generateRanglist(){
     //console.log('Unique values:', values);
     values = values.sort(function(a, b){return b-a});
     
+    // Competition ranking ("1224"): players tied on the same count share a placement,
+    // and the next distinct count gets the placement of its row position.
+    var placedCount = 0;
+    var currentRank = 0;
+    var previousValue;
     for(value of values){
         //console.log('Processing value:', value);
         for(var j = 0; j < ranglist.length; j++){
             if(ranglist[j][0] == value){
+                placedCount++;
+                if(placedCount == 1 || value != previousValue){
+                    currentRank = placedCount;
+                    previousValue = value;
+                }
                 // All users in the data have proper names, no need to filter anonymous users
                 row = document.createElement('tr');
                 row.setAttribute('class','ranglistRow result');
+
+                // Placement column
+                var rankTd = document.createElement('td');
+                rankTd.setAttribute('class', 'ranglist-rank-cell percentage result');
+                rankTd.appendChild(document.createTextNode(currentRank));
+                row.appendChild(rankTd);
 
                 // Player name column
                 var td = document.createElement('td');
