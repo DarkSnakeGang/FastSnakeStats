@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-22T04:27:15.551Z",
+  "lastUpdated": "2026-12-23T03:43:31.756Z",
   "version": 1,
   "backfillComplete": true,
   "otherBackfillComplete": true,
-  "lastVerifyDate": "2026-12-21T06:06:26Z",
-  "seenRuns": 49925,
-  "totalRuns": 49917,
+  "lastVerifyDate": "2026-12-23T02:38:25Z",
+  "seenRuns": 49937,
+  "totalRuns": 49929,
   "totalsByGame": {
-    "o1y9pyk6": 48772,
-    "9dow0go1": 1145
+    "o1y9pyk6": 48783,
+    "9dow0go1": 1146
   },
   "officialTotalsByGame": {
     "checkedAt": "2026-10-10T01:54:41.729Z",
@@ -197,16 +197,16 @@
       "category": "25 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Bridge/25_Apples.json",
-      "count": 147,
-      "sha": "c6bd1ccb8196772a70bc723ea3279a029614806d"
+      "count": 148,
+      "sha": "6e2d76f224c905cc54d292aa0df06234e84c2b11"
     },
     {
       "mode": "Bridge",
       "category": "50 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Bridge/50_Apples.json",
-      "count": 110,
-      "sha": "fc7ae42d5d05bfff246210c4856124feb92048ab"
+      "count": 111,
+      "sha": "0a8d1d0c3e4b5500cea3d3a0e060c488cd2b358c"
     },
     {
       "mode": "Bridge",
@@ -357,8 +357,8 @@
       "category": "50 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Cheese/50_Apples.json",
-      "count": 367,
-      "sha": "f675a07a3a1eace8231d196f0a82fcaabab1a968"
+      "count": 368,
+      "sha": "943975adeb5052010f47bb1b9b2c88eb24c2b4ff"
     },
     {
       "mode": "Cheese",
@@ -453,8 +453,8 @@
       "category": "High Score",
       "board": true,
       "path": "time-travel-cache/runs/Classic/High_Score.json",
-      "count": 13,
-      "sha": "a0b401e61177f5ce0ff8dcb3db6db7fd3c28153f"
+      "count": 14,
+      "sha": "b582407ce9877743623ecfe1a8a85d49e10b7b74"
     },
     {
       "mode": "Dimension",
@@ -501,8 +501,8 @@
       "category": "100 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Gate/100_Apples.json",
-      "count": 121,
-      "sha": "3399c81d36560fe138aa6f8c07b656698138b7a6"
+      "count": 122,
+      "sha": "e7f8c3035d0e479a5ba93ff3bc7ac9c0d0e3f5ac"
     },
     {
       "mode": "Gate",
@@ -517,8 +517,8 @@
       "category": "50 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Gate/50_Apples.json",
-      "count": 219,
-      "sha": "e66d8f42e27726b9853122369de349389be6a0ef"
+      "count": 220,
+      "sha": "1ad7dc89ed40b5e8343fc18d77e9a63bedaf2d68"
     },
     {
       "mode": "Gate",
@@ -917,8 +917,8 @@
       "category": "High Score",
       "board": true,
       "path": "time-travel-cache/runs/Portal/High_Score.json",
-      "count": 773,
-      "sha": "18c546be60b682748bde82651a2d3d6b897c2898"
+      "count": 774,
+      "sha": "213297f5a0a6ba7cea187d7110eeda0cfc9348ba"
     },
     {
       "mode": "Shield",
@@ -1125,24 +1125,24 @@
       "category": "100 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Wall/100_Apples.json",
-      "count": 267,
-      "sha": "c54ace0b888b0e4308e4f4e874d3b31e5c8a891a"
+      "count": 268,
+      "sha": "69ce3f2147905a861d7d83ae093a83db9cfe89ac"
     },
     {
       "mode": "Wall",
       "category": "25 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Wall/25_Apples.json",
-      "count": 1350,
-      "sha": "fb0ab77bf9061ea864d21f2f48e940015a022e28"
+      "count": 1352,
+      "sha": "6a9fcdefc1b4daa162ea9c574298010e894872ee"
     },
     {
       "mode": "Wall",
       "category": "50 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Wall/50_Apples.json",
-      "count": 640,
-      "sha": "35f05ec23f9886cd569fc15133f7f9cb1d161296"
+      "count": 641,
+      "sha": "ebe6384b4ddc7a593ee169f3a2df4a54bbc0ae5d"
     },
     {
       "mode": "Wall",
@@ -1173,8 +1173,8 @@
       "category": "25 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Winged/25_Apples.json",
-      "count": 727,
-      "sha": "8dc1e9e86edf492cd81e3bbbdb7a42224a010dc5"
+      "count": 728,
+      "sha": "d9025f4797ac2c1b2e6e930a10f8471fc0b1349f"
     },
     {
       "mode": "Winged",
