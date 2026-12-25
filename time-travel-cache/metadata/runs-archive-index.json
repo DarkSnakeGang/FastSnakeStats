@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-24T03:46:29.085Z",
+  "lastUpdated": "2026-12-25T03:29:53.200Z",
   "version": 1,
   "backfillComplete": true,
   "otherBackfillComplete": true,
-  "lastVerifyDate": "2026-12-24T03:42:03Z",
-  "seenRuns": 50002,
-  "totalRuns": 49994,
+  "lastVerifyDate": "2026-12-24T22:46:06Z",
+  "seenRuns": 50008,
+  "totalRuns": 50000,
   "totalsByGame": {
-    "o1y9pyk6": 48844,
-    "9dow0go1": 1150
+    "o1y9pyk6": 48849,
+    "9dow0go1": 1151
   },
   "officialTotalsByGame": {
     "checkedAt": "2026-10-10T01:54:41.729Z",
@@ -189,24 +189,24 @@
       "category": "100 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Bridge/100_Apples.json",
-      "count": 61,
-      "sha": "a3e4eb506df65f754d433e7a49083d7897659c37"
+      "count": 62,
+      "sha": "644b6fbd3bcc776f1d4ac313a67cc3048388d263"
     },
     {
       "mode": "Bridge",
       "category": "25 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Bridge/25_Apples.json",
-      "count": 150,
-      "sha": "d35682ead426967b1a1cda4b0cb7d5c3e4c36e52"
+      "count": 151,
+      "sha": "32c6163c7dd0efac7738b34c262b6e1069718b4b"
     },
     {
       "mode": "Bridge",
       "category": "50 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Bridge/50_Apples.json",
-      "count": 114,
-      "sha": "ac526b130f8e6f6cfc3037521b12f8da3cebaae7"
+      "count": 115,
+      "sha": "12ad7b52555dfab870b8a677d6d0c3a7a10faff3"
     },
     {
       "mode": "Bridge",
@@ -221,8 +221,8 @@
       "category": "High Score",
       "board": true,
       "path": "time-travel-cache/runs/Bridge/High_Score.json",
-      "count": 97,
-      "sha": "cf384b1f400f608bf7eca36feff4128ffa559567"
+      "count": 98,
+      "sha": "06c724365fccfeaebfa28e879e65121adcf6e935"
     },
     {
       "mode": "Burger",
@@ -445,16 +445,16 @@
       "category": "All Apples",
       "board": true,
       "path": "time-travel-cache/runs/Classic/All_Apples.json",
-      "count": 1416,
-      "sha": "cbfd1893de9ba8ecfd2987fac26ef264c1ef175f"
+      "count": 1417,
+      "sha": "8bceaae44db96c2ce4200f40cdb04434714f8846"
     },
     {
       "mode": "Classic",
       "category": "High Score",
       "board": true,
       "path": "time-travel-cache/runs/Classic/High_Score.json",
-      "count": 14,
-      "sha": "b582407ce9877743623ecfe1a8a85d49e10b7b74"
+      "count": 15,
+      "sha": "10de1f7b14941f4b46494c49261400dafa29291d"
     },
     {
       "mode": "Dimension",
