@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-25T03:29:53.200Z",
+  "lastUpdated": "2026-12-26T03:28:36.138Z",
   "version": 1,
   "backfillComplete": true,
   "otherBackfillComplete": true,
-  "lastVerifyDate": "2026-12-24T22:46:06Z",
-  "seenRuns": 50008,
-  "totalRuns": 50000,
+  "lastVerifyDate": "2026-12-26T03:27:31Z",
+  "seenRuns": 50014,
+  "totalRuns": 50006,
   "totalsByGame": {
-    "o1y9pyk6": 48849,
+    "o1y9pyk6": 48855,
     "9dow0go1": 1151
   },
   "officialTotalsByGame": {
@@ -437,16 +437,16 @@
       "category": "50 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Classic/50_Apples.json",
-      "count": 2109,
-      "sha": "453876d6e55198948e78aa32a4fbe5d7e11e1d73"
+      "count": 2110,
+      "sha": "10a9a31704f60b40485116d21d1bbc9cd8ca2f63"
     },
     {
       "mode": "Classic",
       "category": "All Apples",
       "board": true,
       "path": "time-travel-cache/runs/Classic/All_Apples.json",
-      "count": 1417,
-      "sha": "8bceaae44db96c2ce4200f40cdb04434714f8846"
+      "count": 1418,
+      "sha": "8bc4d8afb115c16948608534bf6d7fa8371ed5d7"
     },
     {
       "mode": "Classic",
@@ -773,24 +773,24 @@
       "category": "100 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Minesweeper/100_Apples.json",
-      "count": 131,
-      "sha": "fe1dd29bc2f490f43fc8774dc914744b1c4b62af"
+      "count": 132,
+      "sha": "34e051f661bbbd21ecd7ae23d0536df18ccac3f9"
     },
     {
       "mode": "Minesweeper",
       "category": "25 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Minesweeper/25_Apples.json",
-      "count": 505,
-      "sha": "2230c62b334a2ce9b8967ae7851e59a72b29b931"
+      "count": 506,
+      "sha": "d75bebeb8095a847aa31a3313977cce92fac8308"
     },
     {
       "mode": "Minesweeper",
       "category": "50 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Minesweeper/50_Apples.json",
-      "count": 278,
-      "sha": "ca48fb0d392d985394b786aacbebf812af7212ae"
+      "count": 279,
+      "sha": "e4d73ec45220f16187cd5516a491162df8f01694"
     },
     {
       "mode": "Minesweeper",
@@ -1173,8 +1173,8 @@
       "category": "25 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Winged/25_Apples.json",
-      "count": 728,
-      "sha": "d9025f4797ac2c1b2e6e930a10f8471fc0b1349f"
+      "count": 729,
+      "sha": "77003a2588c808aa30bb7ef305c26b25978207a7"
     },
     {
       "mode": "Winged",
