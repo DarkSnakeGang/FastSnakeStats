@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-28T03:29:30.333Z",
+  "lastUpdated": "2026-12-29T05:01:14.773Z",
   "version": 1,
   "backfillComplete": true,
   "otherBackfillComplete": true,
-  "lastVerifyDate": "2026-12-26T22:24:10Z",
-  "seenRuns": 50085,
-  "totalRuns": 50077,
+  "lastVerifyDate": "2026-12-29T03:11:51Z",
+  "seenRuns": 50086,
+  "totalRuns": 50078,
   "totalsByGame": {
-    "o1y9pyk6": 48906,
+    "o1y9pyk6": 48907,
     "9dow0go1": 1171
   },
   "officialTotalsByGame": {
@@ -445,8 +445,8 @@
       "category": "All Apples",
       "board": true,
       "path": "time-travel-cache/runs/Classic/All_Apples.json",
-      "count": 1420,
-      "sha": "9b9d06b252c8ddc724e8066aa6907d922879ee30"
+      "count": 1421,
+      "sha": "52afdf20f469bc232f8d19b0fb083c838b717564"
     },
     {
       "mode": "Classic",
