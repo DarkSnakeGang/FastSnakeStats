@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2027-01-01T04:09:28.327Z",
+  "lastUpdated": "2027-01-02T03:45:49.502Z",
   "version": 1,
   "backfillComplete": true,
   "otherBackfillComplete": true,
-  "lastVerifyDate": "2027-01-01T03:36:08Z",
-  "seenRuns": 50140,
-  "totalRuns": 50132,
+  "lastVerifyDate": "2027-01-01T22:55:49Z",
+  "seenRuns": 50166,
+  "totalRuns": 50158,
   "totalsByGame": {
-    "o1y9pyk6": 48954,
-    "9dow0go1": 1178
+    "o1y9pyk6": 48978,
+    "9dow0go1": 1180
   },
   "officialTotalsByGame": {
     "checkedAt": "2026-10-10T01:54:41.729Z",
@@ -197,16 +197,16 @@
       "category": "25 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Bridge/25_Apples.json",
-      "count": 156,
-      "sha": "8b0afec5fec2eba0dd5b254819149e9e5e0ad8c9"
+      "count": 158,
+      "sha": "c7407e53ad9e2175a47f19a9b6935ea63aafc5ec"
     },
     {
       "mode": "Bridge",
       "category": "50 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Bridge/50_Apples.json",
-      "count": 120,
-      "sha": "fda13b75bc22b26cba2b7a3c0827f6b33143b4b0"
+      "count": 121,
+      "sha": "0c31f4fd6f92b9d2f725e4f7c7118dadad942538"
     },
     {
       "mode": "Bridge",
@@ -421,32 +421,32 @@
       "category": "100 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Classic/100_Apples.json",
-      "count": 615,
-      "sha": "6491a702e30c695e800702f0507660059ff7a9cf"
+      "count": 616,
+      "sha": "fa132034b6eb39de26939dc9d080d2ae977171c5"
     },
     {
       "mode": "Classic",
       "category": "25 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Classic/25_Apples.json",
-      "count": 7725,
-      "sha": "b08800471bc92766d3dbb858190f0ab8cebf133a"
+      "count": 7727,
+      "sha": "77724f6e6343792b1cef285fea0c3802cc90ab04"
     },
     {
       "mode": "Classic",
       "category": "50 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Classic/50_Apples.json",
-      "count": 2112,
-      "sha": "d8409e32acd87c595bd215db7847483d21e9a305"
+      "count": 2113,
+      "sha": "b15352c8eca8999d918eac8c0122ea88bd45c733"
     },
     {
       "mode": "Classic",
       "category": "All Apples",
       "board": true,
       "path": "time-travel-cache/runs/Classic/All_Apples.json",
-      "count": 1423,
-      "sha": "2338c8939b5864898c23335381a7a21ad7bb7039"
+      "count": 1426,
+      "sha": "09812efd8c4576c505046daf5e321b999236dc2a"
     },
     {
       "mode": "Classic",
@@ -533,8 +533,8 @@
       "category": "High Score",
       "board": true,
       "path": "time-travel-cache/runs/Gate/High_Score.json",
-      "count": 229,
-      "sha": "97a5ace7108a84a17f5d9f7be2becde74f8c795e"
+      "count": 230,
+      "sha": "edb96166e76183a56db76ce6841698316642d74f"
     },
     {
       "mode": "Ghost",
@@ -581,8 +581,8 @@
       "category": "100 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Hotdog/100_Apples.json",
-      "count": 165,
-      "sha": "56bd67215292a1ca96007d00309a3310a4b222d3"
+      "count": 166,
+      "sha": "221b64706b894ad5054db5ced8ad78d28ee58087"
     },
     {
       "mode": "Hotdog",
@@ -613,32 +613,32 @@
       "category": "High Score",
       "board": true,
       "path": "time-travel-cache/runs/Hotdog/High_Score.json",
-      "count": 339,
-      "sha": "5bd4aa7b97579d06d2fb0726a06f4947af2bd73c"
+      "count": 340,
+      "sha": "915a218d07efb22de2f88ca85f3636d20f1c3958"
     },
     {
       "mode": "Key",
       "category": "100 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Key/100_Apples.json",
-      "count": 202,
-      "sha": "4f34ebb089678fd2f0e12a170e679a583b2ab5b1"
+      "count": 203,
+      "sha": "88599faf492bd91cdce5cbfd1137ad180688b99e"
     },
     {
       "mode": "Key",
       "category": "25 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Key/25_Apples.json",
-      "count": 652,
-      "sha": "76dad87a7f61ea533769403e820f7a63660c4ba4"
+      "count": 653,
+      "sha": "e6eb9ee812bbe181c220b92ee6b7acb7534afaf2"
     },
     {
       "mode": "Key",
       "category": "50 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Key/50_Apples.json",
-      "count": 392,
-      "sha": "b23dd5aa627c72523c8b05656018a24550220b1c"
+      "count": 394,
+      "sha": "eac6951959b754101551a67165c0e92896260d35"
     },
     {
       "mode": "Key",
@@ -701,8 +701,8 @@
       "category": "100 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Magnet/100_Apples.json",
-      "count": 227,
-      "sha": "06f15a5bcd980d01cacdd039b5e6218513606280"
+      "count": 228,
+      "sha": "dd70e6eb710b3b14b61aac371c39b639bf63f7d5"
     },
     {
       "mode": "Magnet",
@@ -725,8 +725,8 @@
       "category": "All Apples",
       "board": true,
       "path": "time-travel-cache/runs/Magnet/All_Apples.json",
-      "count": 425,
-      "sha": "c730b7fbef2e15962925905eb089003a057b8434"
+      "count": 426,
+      "sha": "f7620d52e51483fcf372a27554ca3bb2433bf8fd"
     },
     {
       "mode": "Magnet",
@@ -813,8 +813,8 @@
       "category": "100 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Peaceful/100_Apples.json",
-      "count": 680,
-      "sha": "a0a11110808adb62ef7ead494dd468d2c4aadfe5"
+      "count": 681,
+      "sha": "869744448eb697402d9579cb9a3e5b0bb9b3fe3c"
     },
     {
       "mode": "Peaceful",
@@ -1157,16 +1157,16 @@
       "category": "High Score",
       "board": true,
       "path": "time-travel-cache/runs/Wall/High_Score.json",
-      "count": 1694,
-      "sha": "874f7319d5c4ba5c31beec8f956b5f9c0278f44e"
+      "count": 1696,
+      "sha": "c2fcb5d77ae34ae35792a28be88845b97c42df14"
     },
     {
       "mode": "Winged",
       "category": "100 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Winged/100_Apples.json",
-      "count": 194,
-      "sha": "d194ece52a9dfa14239fdc3ea84b8ffa4d69b69a"
+      "count": 195,
+      "sha": "6d39ff9f90bf35720fcd30f98d31be601301273a"
     },
     {
       "mode": "Winged",
@@ -1181,8 +1181,8 @@
       "category": "50 Apples",
       "board": true,
       "path": "time-travel-cache/runs/Winged/50_Apples.json",
-      "count": 444,
-      "sha": "ba3e0b7876896f148deac1bc1d490c5abc9c5e05"
+      "count": 445,
+      "sha": "8f5a584512b2caf44454acb6fe709cf28a7f11b7"
     },
     {
       "mode": "Winged",
@@ -1390,8 +1390,8 @@
       "level": null,
       "board": false,
       "path": "time-travel-cache/runs-other/snake_game_ce/Level_Editor_Any_.json",
-      "count": 267,
-      "sha": "577d9565acd82cca04479fbd3d41406d9557b1ca"
+      "count": 269,
+      "sha": "5475d9b96ad19c771efac3f3335f9781d6377090"
     },
     {
       "game": "9dow0go1",
